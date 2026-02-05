@@ -1,0 +1,11 @@
+EMAIL TITLE:
+ORDER: {{ trackingNumber }}
+
+EMAIL BODY:
+
+Orders:
+{{#each orders}}
+- {{ this }}
+{{/each}}
+
+Total: {{ total }}
